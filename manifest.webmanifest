@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "KeyCee’s SmartSplit L. — Income Allocation & Savings Tracker",
+  "short_name": "SmartSplit L.",
+  "description": "Personal income allocation, Needs/Wants/Savings split tracker, cumulative savings vault, and real-time ledger.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F4EE",
+  "theme_color": "#9A8A18",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
